@@ -5,6 +5,9 @@
       <nav class="nav">
         <router-link to="/">Início</router-link>
         <router-link to="/sabores">Sabores</router-link>
+        <router-link to="/novidades">Novidades</router-link>
+        <router-link to="/promocoes">Promoções</router-link>
+        <router-link to="/contato">Contato</router-link>
       </nav>
     </div>
   </header>
@@ -30,6 +33,8 @@ export default {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .logo {
@@ -39,7 +44,7 @@ export default {
 .nav a {
   color: #ffffff;
   text-decoration: none;
-  margin-left: 20px;
+  margin-left: 18px;
   font-weight: 600;
   padding-bottom: 4px;
 }
